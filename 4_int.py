@@ -27,7 +27,19 @@ prompt = "Please type in a number: "
 lower = 5
 upper = 10
 # write your code here:
-
-
+def read_input(prompt,lower,upper):
+    while True: 
+        try:
+            value = int(input(prompt))   
+            if value < lower or value > upper:
+                print(f"The number must be between {lower} and {upper}.")
+                continue
+            else:
+                return value8
+            
+        except ValueError:
+            print("You must type a valid integer!")
+        finally:
+            print("Attempt processed.")
 result = read_input(prompt, lower, upper)
-print(f"You typed in: {result}")
+print(f"You typed in: {result}") 
