@@ -25,3 +25,13 @@
 # Operation finished.
 
 # write your code here:
+
+nr = int(input("Enter the numerator: "))
+dnr = int(input("Enter the denominator: "))
+try: 
+    div = nr/dnr
+except:
+    print("You must enter numeric values, second one can't be 0.")
+else:
+    print("Division successful! Result: ", div)
+print("Operation finished.")
